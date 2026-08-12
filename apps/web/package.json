@@ -1,0 +1,31 @@
+{
+  "name": "@quant/web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@quant/auth": "workspace:*",
+    "@quant/database": "workspace:*",
+    "@quant/license": "workspace:*",
+    "@quant/shared": "workspace:*",
+    "@quant/storage": "workspace:*",
+    "@quant/trading": "workspace:*",
+    "@node-rs/argon2": "^2.0.2",
+    "jose": "^5.9.6",
+    "next": "^15.1.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "typescript": "^5.7.3"
+  }
+}
