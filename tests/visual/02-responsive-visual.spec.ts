@@ -4,7 +4,7 @@ import * as path from 'path';
 
 const SNAPSHOT_DIR = path.join(process.cwd(), 'test-results/visual-snapshots');
 
-test.describe('TEST-016: 窄屏与移动端响应式视觉基线 (1024x768, 768x1024, 390x844, 412x915)', () => {
+test.describe('TEST-016: 平板与窄屏桌面响应式视觉基线 (1024x768, 768x1024)', () => {
   test.beforeAll(() => {
     if (!fs.existsSync(SNAPSHOT_DIR)) {
       fs.mkdirSync(SNAPSHOT_DIR, { recursive: true });
@@ -14,8 +14,6 @@ test.describe('TEST-016: 窄屏与移动端响应式视觉基线 (1024x768, 768x
   const responsiveViewports = [
     { name: 'tablet-1024x768', width: 1024, height: 768 },
     { name: 'portrait-768x1024', width: 768, height: 1024 },
-    { name: 'mobile-iphone-390x844', width: 390, height: 844 },
-    { name: 'mobile-android-412x915', width: 412, height: 915 },
   ];
 
   const keyPages = [

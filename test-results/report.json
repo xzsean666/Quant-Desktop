@@ -106,12 +106,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2273,
+                      "duration": 2819,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:29.290Z",
+                      "startTime": "2026-08-12T08:13:02.774Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -140,12 +140,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2572,
+                      "duration": 4379,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:31.738Z",
+                      "startTime": "2026-08-12T08:13:05.940Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -174,12 +174,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2173,
+                      "duration": 3663,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:34.324Z",
+                      "startTime": "2026-08-12T08:13:10.354Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -208,12 +208,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2268,
+                      "duration": 3352,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:36.508Z",
+                      "startTime": "2026-08-12T08:13:14.034Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -242,12 +242,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2086,
+                      "duration": 3429,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:38.791Z",
+                      "startTime": "2026-08-12T08:13:17.399Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -276,12 +276,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2136,
+                      "duration": 3203,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:40.886Z",
+                      "startTime": "2026-08-12T08:13:20.841Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -310,12 +310,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2238,
+                      "duration": 3772,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:43.033Z",
+                      "startTime": "2026-08-12T08:13:24.061Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -344,12 +344,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2175,
+                      "duration": 3244,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:45.281Z",
+                      "startTime": "2026-08-12T08:13:27.852Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -378,12 +378,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1763,
+                      "duration": 2486,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:47.467Z",
+                      "startTime": "2026-08-12T08:13:31.111Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -412,12 +412,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1792,
+                      "duration": 2514,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:49.243Z",
+                      "startTime": "2026-08-12T08:13:33.611Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -446,12 +446,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1792,
+                      "duration": 2611,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:51.045Z",
+                      "startTime": "2026-08-12T08:13:36.138Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -480,12 +480,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1591,
+                      "duration": 2477,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:52.847Z",
+                      "startTime": "2026-08-12T08:13:38.769Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -514,12 +514,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1666,
+                      "duration": 2409,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:54.447Z",
+                      "startTime": "2026-08-12T08:13:41.263Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -548,12 +548,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1617,
+                      "duration": 2497,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:56.122Z",
+                      "startTime": "2026-08-12T08:13:43.683Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -582,12 +582,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1773,
+                      "duration": 2996,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:57.749Z",
+                      "startTime": "2026-08-12T08:13:46.196Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -616,12 +616,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1905,
+                      "duration": 2861,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:14:59.530Z",
+                      "startTime": "2026-08-12T08:13:49.206Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -646,7 +646,7 @@
       "specs": [],
       "suites": [
         {
-          "title": "TEST-016: 窄屏与移动端响应式视觉基线 (1024x768, 768x1024, 390x844, 412x915)",
+          "title": "TEST-016: 平板与窄屏桌面响应式视觉基线 (1024x768, 768x1024)",
           "file": "visual/02-responsive-visual.spec.ts",
           "line": 7,
           "column": 6,
@@ -667,12 +667,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1849,
+                      "duration": 2683,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:15:01.458Z",
+                      "startTime": "2026-08-12T08:13:52.094Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -680,9 +680,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "2870e4d22e929214f966-e2f966a6b9b9409da54c",
+              "id": "2870e4d22e929214f966-1b64ee867d17f3b377bb",
               "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
+              "line": 27,
               "column": 11
             },
             {
@@ -701,12 +701,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2088,
+                      "duration": 2309,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:15:03.347Z",
+                      "startTime": "2026-08-12T08:13:54.804Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -714,9 +714,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "2870e4d22e929214f966-8ca4a951a52b7fe96b68",
+              "id": "2870e4d22e929214f966-9fa4cb1d85f1aa010c54",
               "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
+              "line": 27,
               "column": 11
             },
             {
@@ -735,12 +735,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1922,
+                      "duration": 2552,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:15:05.449Z",
+                      "startTime": "2026-08-12T08:13:57.124Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -748,9 +748,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "2870e4d22e929214f966-62e0d729e62535566049",
+              "id": "2870e4d22e929214f966-2349963c5f64d420d077",
               "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
+              "line": 27,
               "column": 11
             },
             {
@@ -769,12 +769,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2054,
+                      "duration": 2387,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:15:07.394Z",
+                      "startTime": "2026-08-12T08:13:59.686Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -782,9 +782,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "2870e4d22e929214f966-7cb94155f754b4c98cde",
+              "id": "2870e4d22e929214f966-419a05fcc211499446ec",
               "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
+              "line": 27,
               "column": 11
             },
             {
@@ -803,12 +803,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1801,
+                      "duration": 2443,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:15:09.465Z",
+                      "startTime": "2026-08-12T08:14:02.088Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -816,9 +816,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "2870e4d22e929214f966-f74e08a58133ec7ed550",
+              "id": "2870e4d22e929214f966-882d79412b5016de2e33",
               "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
+              "line": 27,
               "column": 11
             },
             {
@@ -837,12 +837,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1783,
+                      "duration": 2491,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:15:11.276Z",
+                      "startTime": "2026-08-12T08:14:04.544Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -850,213 +850,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "2870e4d22e929214f966-9d54ece78c3eb465e6ed",
+              "id": "2870e4d22e929214f966-bb891cd65557e641514d",
               "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
-              "column": 11
-            },
-            {
-              "title": "响应式视口 mobile-iphone-390x844 - 页面: overview",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "desktop-chrome",
-                  "projectName": "desktop-chrome",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1634,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-08-12T06:15:13.069Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "2870e4d22e929214f966-cdb0a288108d91d49376",
-              "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
-              "column": 11
-            },
-            {
-              "title": "响应式视口 mobile-iphone-390x844 - 页面: trade",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "desktop-chrome",
-                  "projectName": "desktop-chrome",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1645,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-08-12T06:15:14.711Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "2870e4d22e929214f966-42075ca1af3fb37cd368",
-              "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
-              "column": 11
-            },
-            {
-              "title": "响应式视口 mobile-iphone-390x844 - 页面: connections",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "desktop-chrome",
-                  "projectName": "desktop-chrome",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1594,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-08-12T06:15:16.365Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "2870e4d22e929214f966-167b75700dd7b411c722",
-              "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
-              "column": 11
-            },
-            {
-              "title": "响应式视口 mobile-android-412x915 - 页面: overview",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "desktop-chrome",
-                  "projectName": "desktop-chrome",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1652,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-08-12T06:15:17.967Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "2870e4d22e929214f966-f8644dfdc96c12850933",
-              "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
-              "column": 11
-            },
-            {
-              "title": "响应式视口 mobile-android-412x915 - 页面: trade",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "desktop-chrome",
-                  "projectName": "desktop-chrome",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1658,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-08-12T06:15:19.630Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "2870e4d22e929214f966-1d3160db1e17b982be1d",
-              "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
-              "column": 11
-            },
-            {
-              "title": "响应式视口 mobile-android-412x915 - 页面: connections",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "desktop-chrome",
-                  "projectName": "desktop-chrome",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1619,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-08-12T06:15:21.297Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "2870e4d22e929214f966-e1b50f468b010e6acc9e",
-              "file": "visual/02-responsive-visual.spec.ts",
-              "line": 29,
+              "line": 27,
               "column": 11
             }
           ]
@@ -1092,12 +888,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1753,
+                      "duration": 2447,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:15:22.938Z",
+                      "startTime": "2026-08-12T08:14:07.078Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1126,12 +922,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1785,
+                      "duration": 2474,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:15:24.722Z",
+                      "startTime": "2026-08-12T08:14:09.554Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1160,12 +956,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1803,
+                      "duration": 2740,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T06:15:26.517Z",
+                      "startTime": "2026-08-12T08:14:12.038Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1181,13 +977,489 @@
           ]
         }
       ]
+    },
+    {
+      "title": "visual/04-mock-trading-visual.spec.ts",
+      "file": "visual/04-mock-trading-visual.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-022: Mock 仿真交易全流程视觉快照验证 (Connections/Trade/Account/Market/Logs)",
+          "file": "visual/04-mock-trading-visual.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Mock 视觉 1: 连接中心与默认已配置的 VeighNa 官方 TTS 仿真柜台",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2269,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:14.803Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "16093e45eb3ac41f6b11-026a38ce7e407580793f",
+              "file": "visual/04-mock-trading-visual.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "Mock 视觉 2: 快速报单界面与上期所螺纹钢 (RB2410.SHFE) 平今/平昨自适应",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2819,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:17.100Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "16093e45eb3ac41f6b11-064a1b73ffc265bc3082",
+              "file": "visual/04-mock-trading-visual.spec.ts",
+              "line": 35,
+              "column": 7
+            },
+            {
+              "title": "Mock 视觉 3: 提交模拟市价买单、即时撮合成交与持仓更新",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2731,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:19.929Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "16093e45eb3ac41f6b11-d253a64c70a32c7d3b37",
+              "file": "visual/04-mock-trading-visual.spec.ts",
+              "line": 51,
+              "column": 7
+            },
+            {
+              "title": "Mock 视觉 4: 账户资金管理面板、保证金占用与持仓盈亏",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2770,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:22.671Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "16093e45eb3ac41f6b11-cc7eadbd4e7bc1dd8438",
+              "file": "visual/04-mock-trading-visual.spec.ts",
+              "line": 73,
+              "column": 7
+            },
+            {
+              "title": "Mock 视觉 5: 实时多周期 K 线图表与五档盘口深度",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2669,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:25.453Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "16093e45eb3ac41f6b11-d427be4056611f446c01",
+              "file": "visual/04-mock-trading-visual.spec.ts",
+              "line": 84,
+              "column": 7
+            },
+            {
+              "title": "Mock 视觉 6: 动作审计日志与报单成交脱敏事件流",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2569,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:28.133Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "16093e45eb3ac41f6b11-16f5d2b6533463ef1d7e",
+              "file": "visual/04-mock-trading-visual.spec.ts",
+              "line": 96,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "visual/05-strategy-workbench-visual.spec.ts",
+      "file": "visual/05-strategy-workbench-visual.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-STRATEGY: 量化策略工作台与生成器端到端全流程视觉快照验证",
+          "file": "visual/05-strategy-workbench-visual.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "策略视觉 1: 策略监控中心与生命周期管理面板",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2483,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:30.725Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "77f9f8051d063995479e-631a4652c9be7e0e44a4",
+              "file": "visual/05-strategy-workbench-visual.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "策略视觉 2: 可视化策略参数矩阵与 5 大成熟模板生成器",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2883,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:33.233Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "77f9f8051d063995479e-0a2fdfa0ce25a903ae36",
+              "file": "visual/05-strategy-workbench-visual.spec.ts",
+              "line": 37,
+              "column": 7
+            },
+            {
+              "title": "策略视觉 3: Python 策略源码只读预览与 SHA-256 完整性校验",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2710,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:36.126Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "77f9f8051d063995479e-5b002f8fd6f6484a2e5b",
+              "file": "visual/05-strategy-workbench-visual.spec.ts",
+              "line": 60,
+              "column": 7
+            },
+            {
+              "title": "策略视觉 4: 导入外部 Python 策略向导与 AST 安全审计报告",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2707,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:38.849Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "77f9f8051d063995479e-1c56b9333003acb15e07",
+              "file": "visual/05-strategy-workbench-visual.spec.ts",
+              "line": 75,
+              "column": 7
+            },
+            {
+              "title": "策略视觉 5: 回测绩效指标分析、权益曲线与成交清单",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3032,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:41.568Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "77f9f8051d063995479e-c94c31720bae44b86ad7",
+              "file": "visual/05-strategy-workbench-visual.spec.ts",
+              "line": 94,
+              "column": 7
+            },
+            {
+              "title": "策略视觉 6: Demo 仿真试运行、即时撮合与策略订单归因",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2673,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:44.613Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "77f9f8051d063995479e-479998b79d9d6bd619cd",
+              "file": "visual/05-strategy-workbench-visual.spec.ts",
+              "line": 112,
+              "column": 7
+            },
+            {
+              "title": "策略视觉 7: 生产实盘准入门禁 (Live Gate) 与二次风险确认弹窗",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2619,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-12T08:14:47.296Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "77f9f8051d063995479e-148227fa48f7b017e17b",
+              "file": "visual/05-strategy-workbench-visual.spec.ts",
+              "line": 133,
+              "column": 7
+            }
+          ]
+        }
+      ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-08-12T06:14:20.719Z",
-    "duration": 67815.53,
-    "expected": 31,
+    "startTime": "2026-08-12T08:12:54.061Z",
+    "duration": 116115.934,
+    "expected": 38,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
