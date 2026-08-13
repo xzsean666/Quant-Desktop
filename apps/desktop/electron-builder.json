@@ -9,7 +9,12 @@
   },
   "files": [
     "dist/**/*",
-    "package.json"
+    "package.json",
+    "!**/*.d.ts",
+    "!**/*.d.ts.map",
+    "!**/*.js.map",
+    "!**/src{,/**/*}",
+    "!**/tsconfig.json"
   ],
   "extraResources": [
     {
@@ -18,17 +23,14 @@
       "filter": ["**/*"]
     },
     {
-      "from": "../../runtime/python",
+      "from": "../../runtime/python/win-x64",
       "to": "runtime/python",
-      "filter": ["**/*", "!**/*.pyc", "!**/__pycache__"]
+      "filter": ["**/*", "!**/*.pyc", "!**/__pycache__", "!**/tests{,/**/*}"]
     }
   ],
   "asar": true,
-  "asarUnpack": [
-    "**/runtime/**",
-    "**/node_modules/argon2/**"
-  ],
   "win": {
+    "icon": "build/icon.ico",
     "target": [
       {
         "target": "nsis",
@@ -44,6 +46,12 @@
     "deleteAppDataOnUninstall": false,
     "createDesktopShortcut": true,
     "createStartMenuShortcut": true,
-    "shortcutName": "Quant Desktop"
+    "shortcutName": "Quant Desktop",
+    "runAfterFinish": true,
+    "installerIcon": "build/icon.ico",
+    "uninstallerIcon": "build/icon.ico",
+    "installerHeader": "build/installerHeader.bmp",
+    "installerSidebar": "build/installerSidebar.bmp",
+    "uninstallerSidebar": "build/uninstallerSidebar.bmp"
   }
 }

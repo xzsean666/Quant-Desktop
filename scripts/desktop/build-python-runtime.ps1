@@ -10,7 +10,7 @@
     6. Copies engine scripts and generates manifest.json with SHA-256 hashes.
 #>
 param (
-    [string]$PythonVersion = "3.12.3",
+    [string]$PythonVersion = "3.10.11",
     [string]$OutputDir = "$PSScriptRoot/../../runtime/python/win-x64",
     [switch]$SkipDownload
 )

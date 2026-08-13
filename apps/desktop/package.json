@@ -1,6 +1,8 @@
 {
   "name": "@quant/desktop",
   "version": "1.0.0",
+  "description": "Quant Desktop Professional Quantitative Trading Terminal",
+  "author": "Quant Services",
   "private": true,
   "main": "./dist/main.js",
   "scripts": {
@@ -8,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "dev": "tsc && electron ./dist/main.js",
     "pack": "electron-builder --dir",
-    "dist:win": "electron-builder --win nsis --x64"
+    "dist:win": "node ../../scripts/desktop/validate-package-inputs.mjs && electron-builder --win nsis --x64"
   },
   "dependencies": {
     "@quant/desktop-runtime": "workspace:*",

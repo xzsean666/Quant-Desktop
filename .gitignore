@@ -10,9 +10,13 @@ lerna-debug.log*
 # Node
 node_modules
 dist
+dist-package
 .next
 out
 build
+
+# Generated Windows desktop runtime and installer inputs
+runtime/python/win-x64
 
 # Environment
 .env

@@ -1,6 +1,8 @@
-# Quant License Server
+# Quant Desktop & License Server
 
-The remote Control Plane for Quant Desktop.
+Modern quantitative trading workspace with embedded Python / vn.py 3.9.2 runtime and remote Control Plane.
+
+📖 **[点击查阅：Quant Desktop 用户使用手册与操作指南 (docs/USER_GUIDE.md)](docs/USER_GUIDE.md)**
 
 ## Architecture
 

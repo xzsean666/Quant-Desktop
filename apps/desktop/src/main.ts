@@ -58,6 +58,114 @@ function resolvePythonPaths() {
   }
 }
 
+let splashWindow: BrowserWindow | null = null;
+
+function createSplashScreen(): BrowserWindow {
+  const splash = new BrowserWindow({
+    width: 460,
+    height: 280,
+    frame: false,
+    transparent: true,
+    resizable: false,
+    alwaysOnTop: true,
+    backgroundColor: '#00000000',
+    webPreferences: {
+      nodeIntegration: false,
+      contextIsolation: true,
+    },
+  });
+
+  const splashHtml = `
+  <!DOCTYPE html>
+  <html>
+  <head>
+    <meta charset="utf-8">
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif; }
+      body {
+        width: 100vw; height: 100vh;
+        display: flex; align-items: center; justify-content: center;
+        background: transparent; -webkit-app-region: drag; user-select: none;
+      }
+      .card {
+        width: 440px; height: 260px;
+        background: linear-gradient(145deg, #0b111e, #070a12);
+        border: 1px solid rgba(56, 189, 248, 0.25);
+        border-radius: 16px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(14, 165, 233, 0.15);
+        padding: 28px 24px;
+        display: flex; flex-direction: column; justify-content: space-between;
+      }
+      .header { display: flex; align-items: center; gap: 14px; }
+      .logo {
+        width: 42px; height: 42px; border-radius: 10px;
+        background: linear-gradient(135deg, #0ea5e9, #6366f1);
+        display: flex; align-items: center; justify-content: center;
+        color: white; font-weight: 800; font-size: 20px;
+        box-shadow: 0 4px 14px rgba(14, 165, 233, 0.4);
+      }
+      .title-group h1 { font-size: 17px; font-weight: 700; color: #f8fafc; letter-spacing: 0.5px; }
+      .title-group p { font-size: 12px; color: #94a3b8; margin-top: 2px; }
+      .status-box {
+        background: rgba(15, 23, 42, 0.6);
+        border: 1px solid rgba(51, 65, 85, 0.4);
+        border-radius: 10px;
+        padding: 12px 14px;
+      }
+      .status-text { font-size: 12px; color: #38bdf8; font-weight: 500; margin-bottom: 8px; display: flex; justify-content: space-between; }
+      .progress-bar {
+        width: 100%; height: 4px; background: #1e293b; border-radius: 2px; overflow: hidden; position: relative;
+      }
+      .progress-fill {
+        height: 100%; background: linear-gradient(90deg, #0ea5e9, #38bdf8, #818cf8);
+        width: 100%; border-radius: 2px;
+        animation: progress-slide 1.8s infinite ease-in-out;
+      }
+      @keyframes progress-slide {
+        0% { transform: translateX(-100%); }
+        50% { transform: translateX(0%); }
+        100% { transform: translateX(100%); }
+      }
+      .footer {
+        display: flex; justify-content: space-between; font-size: 11px; color: #64748b;
+      }
+      .pill {
+        background: rgba(16, 185, 129, 0.12); color: #34d399; padding: 2px 8px; border-radius: 6px; font-weight: 600; font-size: 10px; border: 1px solid rgba(16, 185, 129, 0.25);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="header">
+        <div class="logo">Q</div>
+        <div class="title-group">
+          <h1>Quant Desktop</h1>
+          <p>Windows 专业量化交易终端 · v1.0.0</p>
+        </div>
+      </div>
+      <div class="status-box">
+        <div class="status-text">
+          <span>正在启动 Python 3.12 交易引擎...</span>
+          <span class="pill">DEMO / VNPY READY</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+      <div class="footer">
+        <span>© 2026 Quant Services · 离线仿真与实盘准入门禁</span>
+        <span>x64 Native</span>
+      </div>
+    </div>
+  </body>
+  </html>
+  `;
+
+  splash.loadURL(`data:text/html;charset=utf-8,${encodeURIComponent(splashHtml)}`);
+  splash.show();
+  return splash;
+}
+
 async function createMainWindow(serverUrl: string) {
   mainWindow = new BrowserWindow({
     width: 1366,
@@ -75,6 +183,10 @@ async function createMainWindow(serverUrl: string) {
   });
 
   mainWindow.once('ready-to-show', () => {
+    if (splashWindow && !splashWindow.isDestroyed()) {
+      splashWindow.close();
+      splashWindow = null;
+    }
     mainWindow?.show();
   });
 
@@ -150,6 +262,10 @@ function registerIpcHandlers(secretStorage: DesktopSecretVault) {
 
 async function bootstrap() {
   lifecycle.setStarting();
+
+  if (!isDev) {
+    splashWindow = createSplashScreen();
+  }
 
   const userPaths = getAppPaths();
   const secretStorage = new DesktopSecretVault(userPaths.secretsDir);
