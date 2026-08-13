@@ -1,6 +1,6 @@
 {
   "name": "@quant/desktop",
-  "version": "1.0.0",
+  "version": "1.0.6",
   "description": "Quant Desktop Professional Quantitative Trading Terminal",
   "author": "Quant Services",
   "private": true,

@@ -97,6 +97,13 @@ export class NextServerLauncher extends EventEmitter {
           HOSTNAME: '127.0.0.1',
         };
 
+        if (!this.options.isDev) {
+          env.NODE_PATH = [
+            path.join(this.options.appDir, 'node_modules'),
+            env.NODE_PATH,
+          ].filter(Boolean).join(path.delimiter);
+        }
+
         if (this.options.isDev) {
           // Dev mode: spawn `pnpm next dev`
           this.childProcess = spawn(
@@ -112,11 +119,13 @@ export class NextServerLauncher extends EventEmitter {
           // Standalone production mode: node server.js
           const serverScript =
             this.options.standaloneScriptPath ||
-            path.join(this.options.appDir, '.next/standalone/apps/web/server.js');
+            path.join(this.options.appDir, 'apps/web/server.js');
 
+          // Electron's executable needs this flag when reused as the Node.js
+          // runtime for the standalone Next.js server on packaged Windows.
           this.childProcess = spawn(process.execPath, [serverScript], {
             cwd: path.dirname(serverScript),
-            env,
+            env: { ...env, ELECTRON_RUN_AS_NODE: '1' },
             stdio: 'pipe',
           });
         }

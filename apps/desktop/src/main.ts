@@ -280,6 +280,9 @@ async function bootstrap() {
   nextLauncher = new NextServerLauncher({
     isDev,
     appDir: appWebDir,
+    standaloneScriptPath: isDev
+      ? undefined
+      : path.join(appWebDir, 'apps/web/server.js'),
   });
 
   lifecycle.registerTeardownHook(async () => {

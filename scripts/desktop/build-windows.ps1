@@ -25,6 +25,7 @@ pnpm --filter @quant/shared build
 pnpm --filter @quant/desktop-runtime build
 pnpm --filter @quant/trading build
 pnpm --filter @quant/web build
+node scripts/desktop/prepare-web-runtime.mjs
 pnpm --filter @quant/desktop build
 
 # 2. Python Embedded Runtime

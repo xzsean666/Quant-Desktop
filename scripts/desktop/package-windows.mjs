@@ -11,6 +11,8 @@ function run(command, args) {
   if (result.status !== 0) process.exit(result.status ?? 1);
 }
 
+run('node', ['scripts/desktop/bump-desktop-version.mjs']);
+
 if (process.platform === 'win32') {
   run('powershell.exe', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', 'scripts/desktop/build-windows.ps1']);
 } else {
@@ -18,6 +20,7 @@ if (process.platform === 'win32') {
   run('pnpm', ['--filter', '@quant/desktop-runtime', 'build']);
   run('pnpm', ['--filter', '@quant/trading', 'build']);
   run('pnpm', ['--filter', '@quant/web', 'build']);
+  run('node', ['scripts/desktop/prepare-web-runtime.mjs']);
   run('pnpm', ['--filter', '@quant/desktop', 'build']);
   run('node', ['scripts/desktop/build-python-runtime.mjs']);
   run('node', ['scripts/desktop/validate-package-inputs.mjs']);

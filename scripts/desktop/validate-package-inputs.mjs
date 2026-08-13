@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const requiredFiles = [
   ['desktop host', 'apps/desktop/dist/main.js'],
-  ['Next standalone server', 'apps/web/.next/standalone/apps/web/server.js'],
+  ['packaged Next standalone server', 'apps/web/.next/standalone-packaged/apps/web/server.js'],
   ['embedded Python executable', 'runtime/python/win-x64/python.exe'],
   ['Python engine entrypoint', 'runtime/python/win-x64/engine/engine.py'],
   ['runtime manifest', 'runtime/python/win-x64/manifest.json'],
