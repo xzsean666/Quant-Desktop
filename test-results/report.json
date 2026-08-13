@@ -3,8 +3,7 @@
     "argv": [
       "/home/sean/.nvm/versions/node/v24.2.0/bin/node",
       "/home/sean/git/Quant-Services/Quant-Desktop/node_modules/@playwright/test/cli.js",
-      "test",
-      "tests/visual"
+      "test"
     ],
     "configFile": "/home/sean/git/Quant-Services/Quant-Desktop/playwright.config.ts",
     "rootDir": "/home/sean/git/Quant-Services/Quant-Desktop/tests",
@@ -78,6 +77,618 @@
   },
   "suites": [
     {
+      "title": "e2e/01-mode.spec.ts",
+      "file": "e2e/01-mode.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-005: 启动、导航与 Demo/Live 模式状态 (E2E-001)",
+          "file": "e2e/01-mode.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证默认免注册免授权启动并进入 DEMO 模式",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2342,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:42:54.283Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f4e127c7cb09e66f6ffb-a8fb18e16b7e334521ac",
+              "file": "e2e/01-mode.spec.ts",
+              "line": 8,
+              "column": 7
+            },
+            {
+              "title": "验证全局左侧导航栏全部 8 个页面可正常跳转",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14403,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:42:56.769Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f4e127c7cb09e66f6ffb-5face98aa3e61be9d83d",
+              "file": "e2e/01-mode.spec.ts",
+              "line": 21,
+              "column": 7
+            },
+            {
+              "title": "验证切换到 LIVE 模式必须经过二次确认输入",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3090,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:11.189Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f4e127c7cb09e66f6ffb-476d5d36eadbf7eca827",
+              "file": "e2e/01-mode.spec.ts",
+              "line": 40,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e/02-connections-demo.spec.ts",
+      "file": "e2e/02-connections-demo.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-006: Demo 连接 onboarding 与四通道探测 (E2E-002)",
+          "file": "e2e/02-connections-demo.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证新建连接、动态字段渲染、四通道探测及保存为活动连接",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2677,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:14.314Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "064d03a9fc7d9fc55b9d-cb336c19ed1cb0fb62df",
+              "file": "e2e/02-connections-demo.spec.ts",
+              "line": 8,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e/03-connections-live.spec.ts",
+      "file": "e2e/03-connections-live.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-007: Live mock 安全 onboarding 与 secret 防泄漏 (E2E-003)",
+          "file": "e2e/03-connections-live.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证敏感密码字段遮罩、保存脱敏及无明文 Secret 泄漏",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2486,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:17.015Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "83555f582b530b39e5ea-db80a9e65b7b6a397d12",
+              "file": "e2e/03-connections-live.spec.ts",
+              "line": 9,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e/04-market.spec.ts",
+      "file": "e2e/04-market.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-008: 行情、K 线、source、时区和 stale (E2E-004)",
+          "file": "e2e/04-market.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证自选标的列表切换、K线图表与五档盘口渲染",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2878,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:19.523Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "eead0e55587ab0cdf962-7ee34d4487d9a7fcc37e",
+              "file": "e2e/04-market.spec.ts",
+              "line": 8,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e/05-trading.spec.ts",
+      "file": "e2e/05-trading.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-009: 订单、成交、撤单与持仓 (E2E-005)",
+          "file": "e2e/05-trading.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证限价单与市价单报单、成交回报、持仓更新与撤单",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2737,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:22.426Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "92dde247a3565d100ed5-82c581ad676d240c5aa8",
+              "file": "e2e/05-trading.spec.ts",
+              "line": 8,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e/06-account.spec.ts",
+      "file": "e2e/06-account.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-010: 账户、持仓、风险和资金快照 (E2E-006)",
+          "file": "e2e/06-account.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证账户资金指标卡片与持仓明细展示",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2312,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:25.201Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0ef8b8bafde9ff4e982c-2468043dd7226b44cae0",
+              "file": "e2e/06-account.spec.ts",
+              "line": 8,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e/07-strategies.spec.ts",
+      "file": "e2e/07-strategies.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-011: 策略生命周期与订单归因 (E2E-007)",
+          "file": "e2e/07-strategies.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证策略列表渲染、启动/停止状态切换及参数查看",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2718,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:27.535Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d4107eb6ed0131d9131b-ddb996621842618eea49",
+              "file": "e2e/07-strategies.spec.ts",
+              "line": 8,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e/08-pnl-logs.spec.ts",
+      "file": "e2e/08-pnl-logs.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-012: PnL 分析与审计日志导出 (E2E-008)",
+          "file": "e2e/08-pnl-logs.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证 PnL 统计指标卡片与策略归因明细",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2507,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:30.273Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e6d595d9daa5154a7089-9408977a0235046575a1",
+              "file": "e2e/08-pnl-logs.spec.ts",
+              "line": 4,
+              "column": 7
+            },
+            {
+              "title": "验证动作审计日志展示与导出功能",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2201,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:32.795Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e6d595d9daa5154a7089-474f6edcd50fb06eee57",
+              "file": "e2e/08-pnl-logs.spec.ts",
+              "line": 20,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e/09-recovery.spec.ts",
+      "file": "e2e/09-recovery.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-013: 刷新、状态恢复与幂等 (E2E-009)",
+          "file": "e2e/09-recovery.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证页面刷新后模式保持与状态正常渲染",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4734,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:35.011Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "abc1313ab35434749820-f3de7db647e99d28fbf6",
+              "file": "e2e/09-recovery.spec.ts",
+              "line": 4,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e/10-reset-isolation.spec.ts",
+      "file": "e2e/10-reset-isolation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-014: Demo Reset 与数据隔离 (E2E-010)",
+          "file": "e2e/10-reset-isolation.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "验证 Demo 重置清空委托与持仓，且不破坏应用结构",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2803,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:43:39.761Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0e924de7326e8317327f-0595de88b6ea944ec20f",
+              "file": "e2e/10-reset-isolation.spec.ts",
+              "line": 4,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "visual/01-desktop-visual.spec.ts",
       "file": "visual/01-desktop-visual.spec.ts",
       "column": 0,
@@ -106,12 +717,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2819,
+                      "duration": 2424,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:02.774Z",
+                      "startTime": "2026-08-13T01:43:42.590Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -140,12 +751,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 4379,
+                      "duration": 2497,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:05.940Z",
+                      "startTime": "2026-08-13T01:43:45.046Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -174,12 +785,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3663,
+                      "duration": 2506,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:10.354Z",
+                      "startTime": "2026-08-13T01:43:47.561Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -208,12 +819,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3352,
+                      "duration": 2492,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:14.034Z",
+                      "startTime": "2026-08-13T01:43:50.079Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -242,12 +853,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3429,
+                      "duration": 2400,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:17.399Z",
+                      "startTime": "2026-08-13T01:43:52.584Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -276,12 +887,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3203,
+                      "duration": 2464,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:20.841Z",
+                      "startTime": "2026-08-13T01:43:54.999Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -310,12 +921,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3772,
+                      "duration": 2444,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:24.061Z",
+                      "startTime": "2026-08-13T01:43:57.476Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -344,12 +955,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3244,
+                      "duration": 2490,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:27.852Z",
+                      "startTime": "2026-08-13T01:43:59.930Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -378,12 +989,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2486,
+                      "duration": 2534,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:31.111Z",
+                      "startTime": "2026-08-13T01:44:02.430Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -412,12 +1023,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2514,
+                      "duration": 2274,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:33.611Z",
+                      "startTime": "2026-08-13T01:44:04.980Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -446,12 +1057,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2611,
+                      "duration": 2672,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:36.138Z",
+                      "startTime": "2026-08-13T01:44:07.271Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -480,12 +1091,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2477,
+                      "duration": 2608,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:38.769Z",
+                      "startTime": "2026-08-13T01:44:09.957Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -514,12 +1125,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2409,
+                      "duration": 2430,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:41.263Z",
+                      "startTime": "2026-08-13T01:44:12.582Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -548,12 +1159,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2497,
+                      "duration": 2385,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:43.683Z",
+                      "startTime": "2026-08-13T01:44:15.027Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -582,12 +1193,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2996,
+                      "duration": 2427,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:46.196Z",
+                      "startTime": "2026-08-13T01:44:17.420Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -616,12 +1227,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2861,
+                      "duration": 2309,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:49.206Z",
+                      "startTime": "2026-08-13T01:44:19.863Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -667,12 +1278,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2683,
+                      "duration": 2393,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:52.094Z",
+                      "startTime": "2026-08-13T01:44:22.196Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -701,12 +1312,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2309,
+                      "duration": 2436,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:54.804Z",
+                      "startTime": "2026-08-13T01:44:24.622Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -735,12 +1346,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2552,
+                      "duration": 2256,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:57.124Z",
+                      "startTime": "2026-08-13T01:44:27.070Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -769,12 +1380,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2387,
+                      "duration": 2507,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:13:59.686Z",
+                      "startTime": "2026-08-13T01:44:29.340Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -803,12 +1414,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2443,
+                      "duration": 2629,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:02.088Z",
+                      "startTime": "2026-08-13T01:44:31.858Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -837,12 +1448,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2491,
+                      "duration": 2374,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:04.544Z",
+                      "startTime": "2026-08-13T01:44:34.497Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -888,12 +1499,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2447,
+                      "duration": 2408,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:07.078Z",
+                      "startTime": "2026-08-13T01:44:36.894Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -922,12 +1533,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2474,
+                      "duration": 2490,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:09.554Z",
+                      "startTime": "2026-08-13T01:44:39.331Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -956,12 +1567,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2740,
+                      "duration": 2534,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:12.038Z",
+                      "startTime": "2026-08-13T01:44:41.832Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1007,12 +1618,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2269,
+                      "duration": 2469,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:14.803Z",
+                      "startTime": "2026-08-13T01:44:44.386Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1041,12 +1652,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2819,
+                      "duration": 2696,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:17.100Z",
+                      "startTime": "2026-08-13T01:44:46.884Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1075,12 +1686,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2731,
+                      "duration": 2454,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:19.929Z",
+                      "startTime": "2026-08-13T01:44:49.599Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1109,12 +1720,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2770,
+                      "duration": 2506,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:22.671Z",
+                      "startTime": "2026-08-13T01:44:52.070Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1143,12 +1754,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2669,
+                      "duration": 2474,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:25.453Z",
+                      "startTime": "2026-08-13T01:44:54.590Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1177,12 +1788,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2569,
+                      "duration": 2648,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:28.133Z",
+                      "startTime": "2026-08-13T01:44:57.076Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1228,12 +1839,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2483,
+                      "duration": 2564,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:30.725Z",
+                      "startTime": "2026-08-13T01:44:59.743Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1262,12 +1873,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2883,
+                      "duration": 2912,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:33.233Z",
+                      "startTime": "2026-08-13T01:45:02.331Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1296,12 +1907,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2710,
+                      "duration": 2352,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:36.126Z",
+                      "startTime": "2026-08-13T01:45:05.255Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1330,12 +1941,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2707,
+                      "duration": 2675,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:38.849Z",
+                      "startTime": "2026-08-13T01:45:07.616Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1364,12 +1975,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3032,
+                      "duration": 2769,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:41.568Z",
+                      "startTime": "2026-08-13T01:45:10.307Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1398,12 +2009,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2673,
+                      "duration": 2811,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:44.613Z",
+                      "startTime": "2026-08-13T01:45:13.090Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1432,12 +2043,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2619,
+                      "duration": 2784,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-12T08:14:47.296Z",
+                      "startTime": "2026-08-13T01:45:15.913Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -1453,13 +2064,761 @@
           ]
         }
       ]
+    },
+    {
+      "title": "visual/06-electron-desktop-visual.spec.ts",
+      "file": "visual/06-electron-desktop-visual.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-ELECTRON-DESKTOP: Electron 桌面端原生界面与 vn.py 引擎集成全链路视觉回归",
+          "file": "visual/06-electron-desktop-visual.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "桌面视觉 1: 首页 Overview 看板与 vn.py 引擎健康状态指示器",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2414,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:18.713Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "eda81d875a9822f9860c-03246d88d735c127d82e",
+              "file": "visual/06-electron-desktop-visual.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "桌面视觉 2: 深度行情与 K 线图表渲染 (IF2406.CFFEX)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3112,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:21.151Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "eda81d875a9822f9860c-401b9ac9b6057d470610",
+              "file": "visual/06-electron-desktop-visual.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "桌面视觉 3: 专业报单面板与持仓头寸明细",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2459,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:24.277Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "eda81d875a9822f9860c-4a7ea2bbeadea6e773f8",
+              "file": "visual/06-electron-desktop-visual.spec.ts",
+              "line": 45,
+              "column": 7
+            },
+            {
+              "title": "桌面视觉 4: 交易网关连接矩阵与 CTP 柜台四通道健康探测模态框",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2344,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:26.756Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "eda81d875a9822f9860c-1b1dfd9a71b53449e61f",
+              "file": "visual/06-electron-desktop-visual.spec.ts",
+              "line": 55,
+              "column": 7
+            },
+            {
+              "title": "桌面视觉 5: 策略工作台、Python 源码编辑器与生命周期监控",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2629,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:29.111Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "eda81d875a9822f9860c-1a9dfc964e3506616d8f",
+              "file": "visual/06-electron-desktop-visual.spec.ts",
+              "line": 65,
+              "column": 7
+            },
+            {
+              "title": "桌面视觉 6: PnL 盈亏归因分析与高保真资产净值曲线",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2497,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:31.750Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "eda81d875a9822f9860c-6695e59c0e0439b4db49",
+              "file": "visual/06-electron-desktop-visual.spec.ts",
+              "line": 75,
+              "column": 7
+            },
+            {
+              "title": "桌面视觉 7: 结构化审计日志流与脱敏导出中心",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2501,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:34.259Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "eda81d875a9822f9860c-b034978d0949cc7ec9e3",
+              "file": "visual/06-electron-desktop-visual.spec.ts",
+              "line": 85,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "visual/07-electron-dialogs-visual.spec.ts",
+      "file": "visual/07-electron-dialogs-visual.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-DIALOGS: Electron 桌面端全部弹窗、抽屉与交互覆盖层视觉快照",
+          "file": "visual/07-electron-dialogs-visual.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "弹窗视觉 1: 新建交易连接弹窗与动态 CTP 柜台凭据表单",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2607,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:36.794Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "19b53da5b69bd2f13d4a-7bbb95dba4a4ff2e7d26",
+              "file": "visual/07-electron-dialogs-visual.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "弹窗视觉 2: CTP 柜台四通道 (网络/行情/交易/账户) 诊断探测结果卡片",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2656,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:39.430Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "19b53da5b69bd2f13d4a-e135e7e1e6f5656652d2",
+              "file": "visual/07-electron-dialogs-visual.spec.ts",
+              "line": 40,
+              "column": 7
+            },
+            {
+              "title": "弹窗视觉 3: LIVE 实盘模式二次风险确认与警示弹窗",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2618,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:42.107Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "19b53da5b69bd2f13d4a-7aa93bdb5db00d6f2c62",
+              "file": "visual/07-electron-dialogs-visual.spec.ts",
+              "line": 61,
+              "column": 7
+            },
+            {
+              "title": "弹窗视觉 4: 策略生成器可视化参数配置矩阵与代码差异预览",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2663,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:44.742Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "19b53da5b69bd2f13d4a-d9170db5a415874e120c",
+              "file": "visual/07-electron-dialogs-visual.spec.ts",
+              "line": 78,
+              "column": 7
+            },
+            {
+              "title": "弹窗视觉 5: 外部 Python 策略导入向导与 AST 安全合规静态审计",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2672,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:47.415Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "19b53da5b69bd2f13d4a-845509ec1f8f297a706f",
+              "file": "visual/07-electron-dialogs-visual.spec.ts",
+              "line": 91,
+              "column": 7
+            },
+            {
+              "title": "弹窗视觉 6: 策略回测绩效评估指标与实盘准入门禁审核面板",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2740,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:50.099Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "19b53da5b69bd2f13d4a-53a9b578378ff45f6727",
+              "file": "visual/07-electron-dialogs-visual.spec.ts",
+              "line": 104,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "visual/08-electron-extreme-viewports-visual.spec.ts",
+      "file": "visual/08-electron-extreme-viewports-visual.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-VIEWPORTS: 极端视口与多分辨率多屏幕适配视觉回归 (4K/2K/FullHD/Laptop/Compact)",
+          "file": "visual/08-electron-extreme-viewports-visual.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "多分辨率视口: ultrawide-2560x1440 - 超宽屏 K 线与盘口布局",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2700,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:52.859Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d595a72991aeb8517c7d-a4ddd8cbf72c8c4e19d6",
+              "file": "visual/08-electron-extreme-viewports-visual.spec.ts",
+              "line": 32,
+              "column": 9
+            },
+            {
+              "title": "多分辨率视口: fhd-1920x1080 - 标准 1080p 交易报单面板",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2646,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:55.585Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d595a72991aeb8517c7d-97654260a92e2c8aae88",
+              "file": "visual/08-electron-extreme-viewports-visual.spec.ts",
+              "line": 32,
+              "column": 9
+            },
+            {
+              "title": "多分辨率视口: laptop-1366x768 - 常见笔记本屏幕策略控制台",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2500,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:45:58.239Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d595a72991aeb8517c7d-7423d01a49903d7cffdb",
+              "file": "visual/08-electron-extreme-viewports-visual.spec.ts",
+              "line": 32,
+              "column": 9
+            },
+            {
+              "title": "多分辨率视口: compact-1024x600 - 迷你窗口资金管理面板",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2447,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:46:00.752Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d595a72991aeb8517c7d-faf0d9864a6b83504736",
+              "file": "visual/08-electron-extreme-viewports-visual.spec.ts",
+              "line": 32,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "visual/09-electron-theme-components-visual.spec.ts",
+      "file": "visual/09-electron-theme-components-visual.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TEST-COMPONENTS: 交易核心高频组件与视觉质感微交互快照",
+          "file": "visual/09-electron-theme-components-visual.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "组件视觉 1: 五档实时盘口深度阶梯与买卖报价挂单量展示",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2354,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:46:03.222Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4329da90b3a39b08a1cb-705c6291afed18c5b5e9",
+              "file": "visual/09-electron-theme-components-visual.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "组件视觉 2: 资产净值变化曲线与日内收益瀑布图",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2639,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:46:05.619Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4329da90b3a39b08a1cb-5f95ecf67bb74f6a1f88",
+              "file": "visual/09-electron-theme-components-visual.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "组件视觉 3: 动作审计日志流严重级别分类筛选 (INFO / WARN / ERROR)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop-chrome",
+                  "projectName": "desktop-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2512,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-13T01:46:08.268Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4329da90b3a39b08a1cb-2181955087c3e731b03c",
+              "file": "visual/09-electron-theme-components-visual.spec.ts",
+              "line": 44,
+              "column": 7
+            }
+          ]
+        }
+      ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-08-12T08:12:54.061Z",
-    "duration": 116115.934,
-    "expected": 38,
+    "startTime": "2026-08-13T01:42:47.323Z",
+    "duration": 203735.727,
+    "expected": 71,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

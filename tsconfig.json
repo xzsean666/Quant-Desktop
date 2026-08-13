@@ -23,7 +23,9 @@
       "@quant/storage": ["packages/storage/src/index.ts"],
       "@quant/storage/*": ["packages/storage/src/*"],
       "@quant/trading": ["packages/trading/src/index.ts"],
-      "@quant/trading/*": ["packages/trading/src/*"]
+      "@quant/trading/*": ["packages/trading/src/*"],
+      "@quant/desktop-runtime": ["packages/desktop-runtime/src/index.ts"],
+      "@quant/desktop-runtime/*": ["packages/desktop-runtime/src/*"]
     }
   },
   "include": ["tests/**/*", "packages/*/src/**/*", "apps/web/**/*"],

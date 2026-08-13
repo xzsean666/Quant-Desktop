@@ -1,8 +1,12 @@
 # 调研与来源记录
 
+## 0. 强制结论
+
+vn.py 是本产品唯一的交易执行内核。`DEMO_VNPY` 使用官方 `vnpy_paperaccount` + 应用内 `LocalFixtureGateway`，`BACKTEST_VNPY` 使用 vn.py CTA backtesting，`LIVE_VNPY` 使用 vn.py 真实 gateway。Electron、Next.js、TypeScript、本地 read model 不得另实现撮合、策略 callback、回测成交或权威 PnL。Windows runtime、引擎启动、交易所配置、安装验收和清理任务详见 [`docs/windows-desktop-packaging`](../windows-desktop-packaging/README.md)。
+
 ## 1. vn.py 官方支持列表
 
-参考：<https://github.com/vnpy/vnpy>（访问日期：2026-08-12）。官方 README 当前列出国内 gateway：CTP、CTP Mini、CTP Securities、FEMAS、Esunny、HTS、XTP、TORA、OST、EMT、SGIT、KsGold、LStar、Rohon、Jees、ComStar、TTS；海外 gateway：Interactive Brokers、Esunny 9.0、Direct Futures；并单列 RQData、XtQuant 和 RPC 等特殊应用/服务。
+参考：<https://github.com/vnpy/vnpy>、<https://github.com/vnpy/vnpy_paperaccount>（访问日期：2026-08-12）。官方 README 当前列出国内 gateway：CTP、CTP Mini、CTP Securities、FEMAS、Esunny、HTS、XTP、TORA、OST、EMT、SGIT、KsGold、LStar、Rohon、Jees、ComStar、TTS；海外 gateway：Interactive Brokers、Esunny 9.0、Direct Futures；并单列 RQData、XtQuant 和 RPC 等特殊应用/服务。`vnpy_paperaccount` 是官方本地仿真 app，不是 gateway；离线 Demo 需要把确定性行情作为 vn.py `BaseGateway` 事件输入。
 
 该列表是“框架生态支持”而非本产品已验证列表。vn.py 4.x 及各 gateway 已拆分为独立包，字段、依赖、许可证、行情/交易能力和版本会变化。实现前要锁定版本并以实际 gateway `connect()`、事件和官方文档做 capability probe。未完成真实账号或仿真验证的项目只能显示“需安装/需验证”。
 
@@ -41,4 +45,3 @@
 3. PnL 不应只展示 gateway 一个字段：策略归因、费用、乘数和无归因订单需要本地可重算模型。
 4. 本地客户端的 API credential 不应上传云端；这属于产品隐私和交易安全约束，不是从某个第三方 UI 直接推导出的事实。
 5. 所有外部资料会变化；实现前重新核对版本和链接，若事实变化先更新本文件和相关决策。
-

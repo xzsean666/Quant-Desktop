@@ -1,5 +1,7 @@
 # Desktop 升级任务拆分
 
+> **执行顺序覆盖说明**：本文件保留迁移前 DTASK 作为产品/UI 契约，但凡涉及 Demo 撮合、策略执行、回测、PnL 或 gateway 交易语义的任务，都不得按本文件旧实现执行。请改用 [`docs/windows-desktop-packaging/02-TASK-BREAKDOWN.md`](../windows-desktop-packaging/02-TASK-BREAKDOWN.md) 的 WDTASK-001 至 WDTASK-038。最终唯一执行引擎是 vn.py；DTASK-004/005/006/023 等旧任务中的 TypeScript/本地执行逻辑只能迁移、删除或改为 vn.py bridge 测试。
+
 本清单面向能力较弱的实现模型。一次只执行一个 `DTASK`，完成并人工验收后才能进入下一个。任务只允许修改列出的文件范围；不能因为“顺手完善”修改其他模块、升级依赖或改 License Server 文档。
 
 ## 执行总规则
@@ -21,9 +23,9 @@
 
 允许修改：`docs/desktop-upgrade/*`。依赖：无。验收：文档链接有效；明确只文档、不改代码；没有新增 API/依赖。
 
-### DTASK-002：定义统一领域对象与模式枚举
+### DTASK-002：定义统一领域对象与 vn.py profile 枚举
 
-目标：为 `DEMO/LIVE`、连接状态、Instrument/Bar/Order/Trade/Position/AccountSnapshot/StrategyRun/PnlPoint/ActionEvent 定义共享契约。
+目标：为 `DEMO_VNPY/BACKTEST_VNPY/LIVE_VNPY`、连接状态、Instrument/Bar/Order/Trade/Position/AccountSnapshot/StrategyRun/PnlPoint/ActionEvent 定义共享契约。
 
 允许修改：Desktop shared/contracts 模块及其测试。依赖：DTASK-001。验收：未知字段拒绝；UTC 时间、金额精度、模式字段测试覆盖；不导入 vn.py 或 UI。
 
@@ -35,21 +37,21 @@
 
 ## 阶段 1：Demo 模式
 
-### DTASK-004：Demo session 状态机
+### DTASK-004：Demo session 状态机（迁移前契约，不单独实现 TS 引擎）
 
-目标：实现 session 级 `DEMO/LIVE` 互斥、切换前停止策略和断开连接的纯状态规则。
+目标：实现 session/profile 级 `DEMO_VNPY/BACKTEST_VNPY/LIVE_VNPY` 互斥、切换前停止 vn.py 策略和断开 gateway 的纯状态规则；不得实现 TS 撮合。
 
 允许修改：mode domain/use case、unit tests。依赖：DTASK-002。验收：运行中不能热切换；Live secret 不被 Demo 读取；所有转换错误稳定。
 
-### DTASK-005：确定性 Demo market data fixture
+### DTASK-005：确定性 Demo market data fixture（迁移到 vn.py）
 
-目标：提供固定时钟、固定 instrument、tick 和 bar 序列，可控制播放速度和断线/stale 状态。
+目标：把固定时钟、instrument、tick 和 bar fixture 接入 vn.py `LocalFixtureGateway`，由 `vnpy_paperaccount` 完成 Demo 订单处理；不要新增 TypeScript market fixture 或撮合器作为最终数据源。
 
 允许修改：Demo adapter、fixtures、tests。依赖：DTASK-002、DTASK-004。验收：无网络运行；同一 seed 结果相同；UTC/市场时区和 stale 标记正确。
 
-### DTASK-006：Demo 撮合器与订单生命周期
+### DTASK-006：Demo 撮合器与订单生命周期（禁止新增 TS 撮合器）
 
-目标：实现提交、部分成交、完全成交、撤单、拒单和延迟的本地模拟。
+目标：验证 vn.py `vnpy_paperaccount` 提供提交、部分成交、完全成交、撤单、拒单和延迟；`LocalFixtureGateway` 只提供行情；TypeScript 只测试 bridge、幂等和事件投影。
 
 允许修改：Demo trading adapter、tests。依赖：DTASK-002、DTASK-005。验收：重复 `client_request_id` 不重复下单；不访问真实 gateway；订单状态事件可重放。
 
@@ -157,9 +159,9 @@
 
 允许修改：local database/repositories/tests。依赖：DTASK-002、DTASK-015。验收：写入顺序稳定；重复事件不重复记账；UI 刷新不产生幽灵订单。
 
-### DTASK-023：本地 PnL 计算器
+### DTASK-023：vn.py PnL 结果投影（禁止独立本地交易口径）
 
-目标：实现已实现/未实现/策略归因/回撤、费用、乘数、币种和 calculation version。
+目标：接收并投影 vn.py engine 的已实现/未实现/策略归因/回撤、费用、乘数、币种和 calculation version；本地重算只能作为审计对账，不能成为交易页面权威值。
 
 允许修改：pnl domain/calculator/tests。依赖：DTASK-022。验收：固定样例覆盖开平、部分成交、费用、无归因和 stale 价格；账户与策略 PnL 分开。
 
@@ -200,4 +202,3 @@
 ### DTASK-103：自动重连后策略恢复
 
 前置：重复下单、订单对账和风控设计。默认只恢复查询和行情，不自动恢复策略下单。
-

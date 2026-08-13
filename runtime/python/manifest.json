@@ -1,0 +1,44 @@
+{
+  "runtime_id": "python-vnpy-win-x64-3.9.2",
+  "python_version": "3.12.3",
+  "vnpy_version": "3.9.2",
+  "gateway_packages": [
+    {
+      "name": "vnpy_ctp",
+      "version": "6.7.7.0",
+      "license": "MIT"
+    },
+    {
+      "name": "vnpy_tts",
+      "version": "6.7.2.0",
+      "license": "MIT"
+    },
+    {
+      "name": "vnpy_xtp",
+      "version": "2.2.33.2",
+      "license": "LGPL"
+    }
+  ],
+  "strategy_apps": [
+    "vnpy_ctastrategy"
+  ],
+  "backtest_apps": [
+    "vnpy_ctabacktester"
+  ],
+  "architecture": "win-x64",
+  "vc_runtime": "vcredist_x64_2022",
+  "engine_protocol": "1.0.0",
+  "created_at": "2026-08-12T11:05:43.358Z",
+  "files_sha256": {
+    "README.md": "6b84a798482a0c87bb66d0deda41a51479876421d940d8414f31c8a27bdeb21a",
+    "engine/__init__.py": "8171ff4cc3fa4b3d6e690a9c85765d04ea8c25284f3881f53a564d388b3f622b",
+    "engine/backtest_adapter.py": "f7c703f35b8dbd6062bd305c21638ea9fd459e2b5b9a7d30c56ef1457e45c128",
+    "engine/engine.py": "e3fc81a0d1c368a9fc4165c22593e96d26976dda01d52af6d73438a62f495366",
+    "engine/gateway_probe.py": "35ecc0811b9687611a17a2f76eaf62e6c96054dd5cbbe7bd16ed44fed4017df1",
+    "engine/local_fixture_gateway.py": "5b21a9517b54f201965adf4c91ea1b342f076165e936beaea0ddef5a5c227eb2",
+    "engine/models.py": "0f0f4e560dee60337f9572fecd8fc78affa28626bbd4da59f4c68093e781daa6",
+    "engine/paper_adapter.py": "dad58977bf86a69e197c25fcf359b4b8b811f7aeaeb35199ea2060d9b975854d",
+    "engine/strategy_runner.py": "28b62cd8dccc3f9080021b92f912af3da54963910fcf646eaab3c8e2fa6f063a",
+    "requirements.txt": "8810bc4996e7631051182da631cb164cbe55da97b7315641def640b31dc8b2a0"
+  }
+}

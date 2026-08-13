@@ -19,6 +19,7 @@ export * from './adapters/demo/market-fixture';
 export * from './adapters/demo/matching-engine';
 export * from './adapters/memory/trading-store';
 export * from './adapters/gateways/ctp-gateway.adapter';
+export * from './adapters/gateways/vnpy-gateway.adapter';
 export * from './application/connection-manager';
 export * from './application/manifest-form';
 export * from './application/test-connection.usecase';

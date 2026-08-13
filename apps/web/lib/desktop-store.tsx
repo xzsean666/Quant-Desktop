@@ -728,10 +728,77 @@ export function DesktopProvider({ children }: { children: React.ReactNode }) {
     return () => clearInterval(interval);
   }, [fixture, selectedSymbol]);
 
+  // Synchronize events from vn.py Engine when running inside Electron Desktop Host
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const desktop = (window as any).quantDesktop || (window as any).electronAPI;
+    if (!desktop || typeof desktop.onEngineMessage !== 'function') return;
+
+    const cleanup = desktop.onEngineMessage((msg: any) => {
+      if (!msg || !msg.message_type) return;
+
+      if (msg.message_type === 'tick' && msg.payload) {
+        const payload = msg.payload;
+        if (payload.symbol === selectedSymbol) {
+          const liveTick: Tick = {
+            symbol: payload.symbol,
+            gateway_symbol: payload.symbol,
+            last_price: payload.last_price || 0,
+            open_price: payload.open_price || payload.last_price || 0,
+            high_price: payload.high_price || payload.last_price || 0,
+            low_price: payload.low_price || payload.last_price || 0,
+            turnover: payload.turnover || 0,
+            market_timezone: 'Asia/Shanghai',
+            bid_price_1: payload.bid_price_1 || payload.last_price || 0,
+            bid_volume_1: payload.bid_volume_1 || 1,
+            ask_price_1: payload.ask_price_1 || payload.last_price || 0,
+            ask_volume_1: payload.ask_volume_1 || 1,
+            volume: payload.volume || 0,
+            open_interest: payload.open_interest || 0,
+            timestamp: msg.occurred_at || new Date().toISOString(),
+            source: 'vnpy_engine',
+            is_stale: false,
+          };
+          setCurrentTick(liveTick);
+        }
+      } else if (msg.message_type === 'account' && msg.payload) {
+        const p = msg.payload;
+        const liveSnapshot: AccountSnapshot = {
+          account_id: p.account_id || 'VNPY_LIVE',
+          balance: p.balance || 1000000,
+          equity: p.balance || 1000000,
+          available: p.available || 1000000,
+          margin_used: 0,
+          margin_available: p.available || 1000000,
+          realized_pnl: 0,
+          unrealized_pnl: 0,
+          currency: 'CNY',
+          as_of: msg.occurred_at || new Date().toISOString(),
+          source: 'vnpy_engine',
+          stale_after: new Date(Date.now() + 60000).toISOString(),
+          mode: mode,
+        };
+        store.saveAccountSnapshot(liveSnapshot);
+        setAccountSnapshot(liveSnapshot);
+      }
+    });
+
+    return () => {
+      cleanup();
+    };
+  }, [mode, selectedSymbol, store]);
+
   // Mode switcher with store refresh
   const setMode = (newMode: SessionMode) => {
     setModeState(newMode);
     refreshStoreState(newMode);
+    if (typeof window !== 'undefined') {
+      const desktop = (window as any).quantDesktop || (window as any).electronAPI;
+      if (desktop && typeof desktop.selectMode === 'function') {
+        const engineProfile = newMode === 'LIVE' ? 'LIVE_VNPY' : newMode === 'DEMO' ? 'DEMO_VNPY' : 'DEMO_VNPY';
+        desktop.selectMode(engineProfile).catch(() => {});
+      }
+    }
   };
 
   const activeConnection = useMemo(() => {

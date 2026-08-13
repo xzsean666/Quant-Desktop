@@ -1,0 +1,24 @@
+{
+  "name": "@quant/desktop",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsc && electron ./dist/main.js",
+    "pack": "electron-builder --dir",
+    "dist:win": "electron-builder --win nsis --x64"
+  },
+  "dependencies": {
+    "@quant/desktop-runtime": "workspace:*",
+    "@quant/shared": "workspace:*",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.7.2"
+  }
+}

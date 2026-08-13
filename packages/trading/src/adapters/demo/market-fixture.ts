@@ -162,9 +162,8 @@ export class DemoMarketFixture {
 
   public generateHistoricalBars(symbol: string, count: number, interval: string = '1m'): Bar[] {
     const bars: Bar[] = [];
-    let currentPrice = this.instrumentPrices.get(symbol) ?? 3500.0;
+    const currentPrice = this.instrumentPrices.get(symbol) ?? 3500.0;
     const intervalMinutes = interval === '5m' ? 5 : interval === '15m' ? 15 : interval === '1d' ? 240 : 1;
-    let startTime = new Date(this.currentTime.getTime() - count * intervalMinutes * 60 * 1000);
 
     const inst = DEMO_INSTRUMENTS.find((i) => i.symbol === symbol);
     const priceTick = inst?.price_tick ?? 0.2;
@@ -172,22 +171,38 @@ export class DemoMarketFixture {
     const exCode = symbol.split('.')[1] ?? 'CFFEX';
     const spec = getExchangeSpec(exCode);
 
+    // Natural intraday wave + realistic candle volatility
+    const swing = Math.max(priceTick * 6, currentPrice * 0.0012);
+    const barNoise = Math.max(priceTick * 2, currentPrice * 0.0004);
+
+    const prices: number[] = [];
+    for (let i = 0; i < count; i++) {
+      const t = i / (count - 1 || 1);
+      const wave = (Math.sin(t * Math.PI * 3) * 0.6 + Math.cos(t * Math.PI * 5) * 0.4 - Math.cos(Math.PI * 5) * 0.4) * swing * (1 - t * 0.1);
+      const noise = (this.prng.next() - 0.5) * barNoise * 2 * (1 - t * 0.3);
+      const p = currentPrice + wave + noise;
+      prices.push(Number(p.toFixed(decimals)));
+    }
+    // Guarantee final bar close matches currentPrice exactly
+    prices[count - 1] = currentPrice;
+
+    let startTime = new Date(this.currentTime.getTime() - count * intervalMinutes * 60 * 1000);
+
     for (let i = 0; i < count; i++) {
       const barStart = new Date(startTime);
       const barEnd = new Date(startTime.getTime() + intervalMinutes * 60 * 1000);
       startTime = barEnd;
 
-      const open = currentPrice;
-      const step = currentPrice * 0.003;
-      const change1 = (this.prng.next() - 0.5) * step;
-      const change2 = (this.prng.next() - 0.5) * step;
-      const close = Number((open + change1).toFixed(decimals));
-      const high = Number((Math.max(open, close) + Math.abs(change2)).toFixed(decimals));
-      const low = Number((Math.min(open, close) - Math.abs(change1)).toFixed(decimals));
-      const volume = Math.floor(this.prng.nextRange(500, 5000));
+      const close = prices[i];
+      const open = i === 0 ? Number((close - (this.prng.next() - 0.5) * barNoise).toFixed(decimals)) : prices[i - 1];
+      const maxOC = Math.max(open, close);
+      const minOC = Math.min(open, close);
+      const upperShadow = Number(((this.prng.next() * 0.6 + 0.1) * barNoise).toFixed(decimals));
+      const lowerShadow = Number(((this.prng.next() * 0.6 + 0.1) * barNoise).toFixed(decimals));
+      const high = Number((maxOC + upperShadow).toFixed(decimals));
+      const low = Number((minOC - lowerShadow).toFixed(decimals));
+      const volume = Math.floor(this.prng.nextRange(800, 4500));
       const turnover = Math.floor(volume * close * 100);
-
-      currentPrice = close;
 
       bars.push({
         symbol,

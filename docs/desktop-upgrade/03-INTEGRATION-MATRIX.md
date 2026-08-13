@@ -36,9 +36,12 @@
 
 ## 3. MVP 建议范围
 
+**强制规则：所有 MVP 模式都通过 vn.py engine。** `DEMO_VNPY` 必须使用官方 `vnpy_paperaccount` + 实现 vn.py `BaseGateway` 的 `LocalFixtureGateway`，`BACKTEST_VNPY` 必须使用 `vnpy_ctabacktester`/vn.py 回测引擎，`LIVE_VNPY` 使用 vn.py 真实 gateway。`LocalFixtureGateway` 只提供行情事件，不实现第二套撮合；`vnpy_tts`/SimNow 只作为需要网络账号的独立仿真柜台验收路径。本文历史的“内置 Demo adapter”表述只表示迁移前代码，不是最终架构。
+
 ### P0 实现
 
-- `DEMO`：内置 Demo adapter，不依赖外部 gateway。
+- `DEMO_VNPY`：内置 vn.py engine + `vnpy_paperaccount` + `LocalFixtureGateway`。
+- `BACKTEST_VNPY`：内置 vn.py engine + `vnpy_ctabacktester`。
 - `ctp`：中国期货主路径，字段和事件模型覆盖最完整。
 - `xtp`：如果产品首批目标是 A 股/ETF，应与 CTP 并列 P0；否则延后到 P1。
 
@@ -85,7 +88,7 @@ type GatewayManifest = {
 };
 ```
 
-Manifest 只描述字段和能力，不存 secret。实际字段名必须以对应 vn.py gateway `connect()` 签名和官方文档为准，不能从 gateway 名称推断。
+Manifest 只描述字段和能力，不存 secret。实际字段名必须以 Python engine 中对应 vn.py gateway 的 `connect()` 签名、注册信息和官方文档为准，不能从 gateway 名称推断。TypeScript 不得复制一套交易实现。
 
 ## 5. 对接验收矩阵
 
@@ -101,4 +104,3 @@ Manifest 只描述字段和能力，不存 secret。实际字段名必须以对�
 | account | 余额、持仓、委托、成交、查询失败和 stale 标记 |
 | safety | Live 二次确认、断线不自动下单、日志/崩溃报告无 secret |
 | demo isolation | Demo 不读取 Live secret、不访问真实网络、不写 Live 数据 |
-

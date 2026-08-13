@@ -424,6 +424,7 @@ export default function ConnectionsPage() {
           }}
         >
           <div
+            data-testid="connection-form-modal"
             style={{
               backgroundColor: 'var(--bg-surface)',
               border: '1px solid var(--border)',

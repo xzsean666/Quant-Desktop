@@ -3,7 +3,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 
 const SNAPSHOT_DIR = path.join(process.cwd(), 'test-results/visual-snapshots');
-const ARTIFACT_DIR = '/home/sean/.gemini/antigravity-cli/brain/a10ca1b9-578c-4e33-b54b-4520203cbdbb';
+const ARTIFACT_DIR = '/home/sean/.gemini/antigravity-cli/brain/c2f5ad8e-aaf2-46e1-ae78-aaa93a563303';
 
 function saveVisualSnapshot(filename: string) {
   const localPath = path.join(SNAPSHOT_DIR, filename);

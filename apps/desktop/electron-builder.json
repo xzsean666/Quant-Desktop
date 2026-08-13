@@ -1,0 +1,49 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.quant.desktop",
+  "productName": "QuantDesktop",
+  "copyright": "Copyright © 2026 Quant Services",
+  "directories": {
+    "output": "dist-package",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist/**/*",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "../web/.next/standalone",
+      "to": "web",
+      "filter": ["**/*"]
+    },
+    {
+      "from": "../../runtime/python",
+      "to": "runtime/python",
+      "filter": ["**/*", "!**/*.pyc", "!**/__pycache__"]
+    }
+  ],
+  "asar": true,
+  "asarUnpack": [
+    "**/runtime/**",
+    "**/node_modules/argon2/**"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "requestedExecutionLevel": "asInvoker"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "perMachine": false,
+    "deleteAppDataOnUninstall": false,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Quant Desktop"
+  }
+}

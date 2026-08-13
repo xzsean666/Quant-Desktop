@@ -1,0 +1,86 @@
+name: Windows Desktop Release & Packaging CI
+
+on:
+  push:
+    branches: [main, release/*]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-2022
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v3
+        with:
+          version: 10.12.1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Get pnpm store directory
+        shell: bash
+        run: |
+          echo "STORE_PATH=$(pnpm store path --silent)" >> $GITHUB_ENV
+
+      - name: Setup pnpm cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.STORE_PATH }}
+          key: ${{ runner.os }}-pnpm-store-${{ hashFiles('**/pnpm-lock.yaml') }}
+          restore-keys: |
+            ${{ runner.os }}-pnpm-store-
+
+      - name: Install Node Dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Run Test Suite
+        run: pnpm test
+
+      - name: Build Desktop Runtime & Trading Packages
+        run: |
+          pnpm --filter @quant/shared build
+          pnpm --filter @quant/desktop-runtime build
+          pnpm --filter @quant/trading build
+
+      - name: Build Web Standalone
+        run: pnpm --filter @quant/web build
+
+      - name: Build Embedded Python Runtime
+        shell: pwsh
+        run: |
+          ./scripts/desktop/build-python-runtime.ps1
+
+      - name: Audit Native Dependencies & Visual C++
+        shell: pwsh
+        run: |
+          ./scripts/desktop/verify-native-deps.ps1
+
+      - name: Build Electron Host & Package Windows NSIS Setup
+        run: |
+          pnpm --filter @quant/desktop build
+          pnpm --filter @quant/desktop run dist:win
+
+      - name: Upload Windows Installer Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: QuantDesktop-Windows-x64-Setup
+          path: |
+            apps/desktop/dist-package/*.exe
+            runtime/python/manifest.json
+          if-no-files-found: error
+          retention-days: 14

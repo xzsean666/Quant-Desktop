@@ -23,7 +23,7 @@ test.describe('TEST-005: 启动、导航与 Demo/Live 模式状态 (E2E-001)', (
       { id: 'nav-overview', path: '/', title: '交易终端总览' },
       { id: 'nav-market', path: '/market', title: '实时行情与 K 线分析' },
       { id: 'nav-trade', path: '/trade', title: '快速报单' },
-      { id: 'nav-strategies', path: '/strategies', title: '量化策略管理中心' },
+      { id: 'nav-strategies', path: '/strategies', title: '量化策略' },
       { id: 'nav-account', path: '/account', title: '交易账户与资金管理' },
       { id: 'nav-connections', path: '/connections', title: '交易柜台与连接管理' },
       { id: 'nav-pnl', path: '/pnl', title: '收益与绩效分析' },

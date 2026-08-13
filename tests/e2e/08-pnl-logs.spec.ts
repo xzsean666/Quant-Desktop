@@ -13,7 +13,7 @@ test.describe('TEST-012: PnL 分析与审计日志导出 (E2E-008)', () => {
     await expect(breakdownTable).toBeVisible();
 
     // 测试策略筛选
-    await page.getByTestId('pnl-strategy-filter').selectOption('strat_dual_thrust');
+    await page.getByTestId('pnl-strategy-filter').selectOption('strat_dual_thrust_demo');
     await expect(breakdownTable).toBeVisible();
   });
 
