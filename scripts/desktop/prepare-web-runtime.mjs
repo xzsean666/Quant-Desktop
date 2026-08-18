@@ -38,6 +38,21 @@ function copyResolved(sourcePath, destinationPath, activePaths = new Set()) {
 
 copyResolved(sourceDirectory, outputDirectory, new Set([sourceDirectory]));
 
+// Next's standalone output intentionally omits these browser assets. They are
+// required by the rendered HTML (including globals.css), so copy them beside
+// the standalone server before electron-builder packages the web runtime.
+const staticDirectory = path.join(sourceDirectory, '../static');
+if (!fs.existsSync(staticDirectory)) {
+  throw new Error(`Next static assets are missing: ${staticDirectory}`);
+}
+const standaloneAppDirectory = path.join(outputDirectory, 'apps/web');
+copyResolved(staticDirectory, path.join(standaloneAppDirectory, '.next/static'), new Set([staticDirectory]));
+
+const publicDirectory = path.join(repoRoot, 'apps/web/public');
+if (fs.existsSync(publicDirectory)) {
+  copyResolved(publicDirectory, path.join(standaloneAppDirectory, 'public'), new Set([publicDirectory]));
+}
+
 // Next's standalone output preserves pnpm's nested layout. Windows Node
 // resolution does not walk pnpm's virtual store, so expose each package at
 // the conventional root node_modules location as a real directory.
